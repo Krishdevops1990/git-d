@@ -1,0 +1,2 @@
+Hi This is my first git document.
+This is second line.
